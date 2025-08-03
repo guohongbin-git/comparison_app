@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless
+transformers
+torch
+Pillow
+openai
+httpx
